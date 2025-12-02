@@ -1,0 +1,34 @@
+Respuestas práctica SSH
+
+a) ¿Qué tipo de servicio es SSH?
+SSH (Secure Shell) es un protocolo de red que permite conectarse y administrar equipos de forma remota de manera segura, cifrando toda la comunicación entre cliente y servidor.
+
+b) ¿De qué dos maneras podemos autenticarnos en un servidor SSH?
+1. Autenticación por contraseña.
+2. Autenticación por llave pública/privada (clave SSH).
+
+c) ¿Qué es la autenticación interactiva mediante teclado?
+Es un método donde el servidor pide información (como la contraseña u otros datos) y el usuario los escribe directamente en la terminal desde el teclado, paso a paso.
+
+c) ¿Qué diferencias hay entre ellas?
+- Contraseña / teclado interactivo:
+  El usuario debe escribir la contraseña cada vez que se conecta. Si alguien descubre esa contraseña, puede entrar al servidor.
+- Llave pública/privada:
+  Se usa un par de claves. La clave pública se guarda en el servidor y la privada se queda en el equipo del usuario. El servidor verifica la clave sin enviar contraseñas por la red, lo que hace la conexión más segura.
+
+d) ¿Cuál es mejor? ¿Por qué?
+Es mejor la autenticación por llave pública/privada porque:
+- Es más segura que usar solo contraseña.
+- No envía la contraseña por la red.
+- Permite usar passphrase para proteger la clave privada.
+- Es más cómoda cuando se hacen muchas conexiones (puede evitar escribir la contraseña cada vez).
+
+e) ¿Qué significan las siglas SSH?
+SSH significa Secure Shell (Intérprete de órdenes seguro).
+
+f) ¿Para qué puede ser usado SSH?
+SSH se puede usar para:
+- Acceder y administrar servidores de forma remota.
+- Transferir archivos de forma segura (SCP, SFTP).
+- Crear túneles cifrados para otros servicios.
+- Conectarse a repositorios de Git (por ejemplo GitHub) usando autenticación SSH.

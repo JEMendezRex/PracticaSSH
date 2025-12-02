@@ -12,12 +12,19 @@
     h1 {
       text-align: center;
     }
+    p.intro {
+      text-align: center;
+      margin-bottom: 25px;
+    }
     .pregunta {
       background-color: #ffffff;
       padding: 15px;
       margin-bottom: 15px;
       border-radius: 8px;
       box-shadow: 0 0 4px rgba(0,0,0,0.1);
+    }
+    .pregunta h2 {
+      margin-top: 0;
     }
     .pregunta img {
       max-width: 250px;
@@ -28,40 +35,91 @@
 </head>
 <body>
   <h1>Práctica SSH</h1>
-  <p>Imágenes alusivas a las preguntas de la práctica de autenticación SSH.</p>
+  <p class="intro">
+    Preguntas y respuestas sobre SSH, con imágenes alusivas a cada punto.
+  </p>
 
   <div class="pregunta">
     <h2>a) ¿Qué tipo de servicio es SSH?</h2>
+    <p>
+      SSH (Secure Shell) es un <strong>protocolo de red</strong> que permite conectarse
+      y administrar equipos de forma remota de manera segura, cifrando toda la
+      comunicación entre el cliente y el servidor.
+    </p>
     <img src="img/ssh-servicio.png" alt="Servicio SSH">
   </div>
 
   <div class="pregunta">
     <h2>b) ¿De qué dos maneras podemos autenticarnos en un servidor SSH?</h2>
+    <p>
+      Las dos formas más comunes de autenticación en un servidor SSH son:
+    </p>
+    <ul>
+      <li>Autenticación por <strong>contraseña</strong>.</li>
+      <li>Autenticación por <strong>llave pública/privada</strong> (clave SSH).</li>
+    </ul>
     <img src="img/autenticacion-modos.png" alt="Modos de autenticación SSH">
   </div>
 
   <div class="pregunta">
     <h2>c) ¿Qué es la autenticación interactiva mediante teclado?</h2>
-    <img src="img/autenticacion-teclado.png" alt="Autenticación por teclado">
+    <p>
+      Es un método en el que el servidor va pidiendo información
+      (por ejemplo la contraseña u otros datos) y el usuario los escribe
+      directamente en la terminal desde el teclado, paso a paso.
+    </p>
+    <img src="img/autenticacion-teclado.png" alt="Autenticación interactiva por teclado">
   </div>
 
   <div class="pregunta">
     <h2>c) ¿Qué diferencias hay entre ellas?</h2>
+    <p>
+      <strong>Contraseña / teclado interactivo:</strong> el usuario debe escribir la
+      contraseña cada vez que se conecta. Si alguien descubre esa contraseña,
+      puede entrar al servidor.
+    </p>
+    <p>
+      <strong>Llave pública/privada:</strong> se usa un par de claves. La clave pública
+      se guarda en el servidor y la clave privada se queda en el equipo del usuario.
+      El servidor verifica la clave sin enviar contraseñas por la red, lo que hace la
+      conexión más segura.
+    </p>
     <img src="img/diferencias.png" alt="Diferencias entre métodos de autenticación">
   </div>
 
   <div class="pregunta">
     <h2>d) ¿Cuál es mejor? ¿Por qué?</h2>
+    <p>
+      Es mejor la autenticación por <strong>llave pública/privada</strong> porque:
+    </p>
+    <ul>
+      <li>Es más segura que usar solo contraseña.</li>
+      <li>No envía la contraseña por la red.</li>
+      <li>Permite usar una passphrase para proteger la clave privada.</li>
+      <li>Es más cómoda cuando se hacen muchas conexiones.</li>
+    </ul>
     <img src="img/diferencias.png" alt="Método recomendado">
   </div>
 
   <div class="pregunta">
     <h2>e) ¿Qué significan las siglas SSH?</h2>
+    <p>
+      SSH significa <strong>Secure Shell</strong> (intérprete de órdenes seguro).
+    </p>
     <img src="img/siglas-ssh.png" alt="Significado de SSH">
   </div>
 
   <div class="pregunta">
     <h2>f) ¿Para qué puede ser usado SSH?</h2>
+    <p>
+      SSH se puede usar para:
+    </p>
+    <ul>
+      <li>Acceder y administrar servidores de forma remota.</li>
+      <li>Transferir archivos de forma segura (SCP, SFTP).</li>
+      <li>Crear túneles cifrados para otros servicios.</li>
+      <li>Conectarse a repositorios de Git (por ejemplo GitHub) usando autenticación SSH.</li>
+    </ul>
     <img src="img/usos-ssh.png" alt="Usos de SSH">
   </div>
 </body>
